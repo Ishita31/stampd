@@ -78,15 +78,6 @@ function HomeIcon({ className }: { className?: string }) {
   );
 }
 
-function PassportIcon({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
-      <rect x="5" y="3" width="14" height="18" rx="3" stroke="currentColor" strokeWidth="1.7" />
-      <circle cx="12" cy="11" r="3.2" stroke="currentColor" strokeWidth="1.7" />
-      <path d="M8 17.5h8" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
-    </svg>
-  );
-}
 
 function HistoryIcon({ className }: { className?: string }) {
   return (
