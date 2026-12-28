@@ -7,12 +7,10 @@ import { cn } from "@/lib/cn";
 
 const items = [
   { href: "/home", label: "Home", icon: HomeIcon },
-  { href: "/passport", label: "Passport", icon: PassportIcon },
   { href: "/history", label: "History", icon: HistoryIcon },
   { href: "/rewards", label: "Rewards", icon: RewardsIcon },
   { href: "/profile", label: "Profile", icon: ProfileIcon },
 ];
-
 export function Navigation() {
   const pathname = usePathname();
 
